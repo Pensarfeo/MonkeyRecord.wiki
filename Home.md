@@ -24,11 +24,10 @@ The whole app was divided in two main types of components:
 1. There were only very few Components being used
 2. Each Container matched to a specific route in the app
 3. Each Container was a single React component containing all the page logic
-4. Each Page had is how reducer for the redux store: for example there was a paginated resource called idea. The idea resource was also used by 4 more pages and probably it would have been used by more pages in the future and they were planning to repeat the logic for the idea resource for each page it might be needed in the future.
-Just like for resource the same happened for each saga in use, all the constants, API calls, tests & selectors.
-5. Finally each component was displaying not only the loading state but also all possible failure states. As a result loading logic was also repeated everywhere without consistency
+4. Each Page had is how reducer for the redux store: for example there was a paginated resource called idea. The idea resource was also used by 4 more pages and probably it would have been used by more pages in the future. The logic for that resource was repeated in each single page. Just like for resources the same happened for each saga in use, all the constants, API calls, tests & selectors.
+5. Finally each component was displaying not only the loading state but also all possible failure states. As a result loading logic was also repeated everywhere without consistency.
 
-As a consequence each container had a messy file-structure with a very large amount of repetition.
+As a consequence .
 
 ## My initial actions - Reusable components
 
