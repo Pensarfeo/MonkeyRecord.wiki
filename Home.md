@@ -1,13 +1,13 @@
-### Resource management architecture for CitizenLab
+# Resource management architecture for CitizenLab
 
 ## Previous Status
 The app was constituted of a rails, restful, JSON-API backend plus React/Redux in the front end.
 
-# Back End
+### Back End
 * PostgreSQL
 * Rails
-#JSON-API
-* Front End
+* JSON-API
+### Front End
 * React
 * React-Router
 * Redux
@@ -21,7 +21,7 @@ The whole app was divided in two main types of components:
 * Containers: React Components with business logic
 * Components: Components with only view logic
 
-# When I started to work with the app
+## When I started to work with the app
 1. There were only very few Components being used
 2. Each Container matched to a specific route in the app
 3. Each Container was a single React component containing all the page logic
@@ -37,15 +37,6 @@ At first I simply proposed them to just as in the philosophy of react I advised 
 3. I introduced standards on naming conventions
 4. I build reusable components for several resources
 5. Extracted the resource’s logic so that it could be shared by the whole app.
-
-My initial proposal - Reusable components
-When I started to work with the app
-1. Just as in the philosophy of react I advised them to use reusable components and to stop writing monolithic components.
-2. I build a high level component that would deal with loading data and display loading message and error messages consistently.
-3. I also build a component from which to extend form components to standardize data sending and error messages according to their own specifications
-4. I introduced standards on naming conventions
-5. I build reusable components for several resources
-6. Extracted the resource’s logic so that it could be shared by the whole app.
 
 ## My final proposal - Standard Resources
 
