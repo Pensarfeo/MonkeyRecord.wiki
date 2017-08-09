@@ -15,11 +15,10 @@ The app was constituted of a rails, restful, JSON-API backend plus React/Redux i
 * Redux-normalizr / json-api-normalizer
 * Reselect
 
-## Previous Status - React
 The whole app was divided in two main types of components: 
 
-* Containers: React Components with business logic
-* Components: Components with only view logic
+* ~Containers~: React Components with business logic
+* ~Components~: Components with only view logic
 
 ## When I started to work with the app
 1. There were only very few Components being used
