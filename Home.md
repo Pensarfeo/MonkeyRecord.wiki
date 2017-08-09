@@ -30,7 +30,7 @@ Just like for resource the same happened for each saga in use, all the constants
 
 As a consequence each container had a messy file-structure with a very large amount of repetition.
 
-## My initial proposal - Reusable components
+## My initial actions - Reusable components
 
 At first I simply proposed them to just as in the philosophy of react I advised them to use reusable components and to stop writing monolithic components.
 1. I build a high level component that would deal with loading data and display loading message and error messages consistently.
