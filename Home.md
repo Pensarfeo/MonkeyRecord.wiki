@@ -48,7 +48,6 @@ My final proposal was to extract all resource loading logic to a single reducer 
 Furthermore creating actions in such was not only reduced the amount of code 10 fold but it also made dispatching actions and catching misspellings very very simple.
 
 At this point the resources available could be set as a configuration and nested; this would immediately be reflected as different API calls and properly saved in the store. This is how the configuration looked like. Functionalities would define what we would like to do with the resource, statuses where the stages of the request and resource where of course the name of the resource.
-
 ```jsx
 export const functionalities = ['load', 'create', 'delete', 'reset', 'update'];
 export const statuses = ['request', 'requested', 'success', 'error', 'failed'];
@@ -56,7 +55,6 @@ export const resources = ['user', 'area', ['project', 'phase'], 'page', 'topic',
 ```
 
 Usage of actions was now expressive and concise. We only needed to import the action object as
-
 ```jsx
 import { actions } from 'resources';
 ```
